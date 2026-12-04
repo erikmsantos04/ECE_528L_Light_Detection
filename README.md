@@ -12,6 +12,17 @@ The Light Detection (I2C) lab interfaces with the following:
 * OPT3001 Ambient Light Sensor - TI BP-BASSENSORSMKII BoosterPack - [Product Link](https://www.ti.com/tool/BP-BASSENSORSMKII)
 
 ## Analysis and Results
+Struct.c Execution
+<img width="997" height="235" alt="ECE528_STRUCT" src="https://github.com/user-attachments/assets/7b0367e6-f3ba-4647-9e89-f671aa5eea1d" />
+
+Transaction
+<img width="800" height="480" alt="ece528L_i2c_transaction" src="https://github.com/user-attachments/assets/17a937d9-a053-4001-9d44-e807704b1352" />
+
+Address
+<img width="800" height="480" alt="ece528_opt3001_i2c_address" src="https://github.com/user-attachments/assets/c4403544-c127-4ad6-8e05-431d0057fb61" />
+
+SCL Frequency
+<img width="800" height="480" alt="ece528_i2c_clk_freq" src="https://github.com/user-attachments/assets/ccea1a29-4ff7-4716-8691-c5e0a49588e6" />
 
 Algorithm Explanation
 The algorithm works by linearly scaling the lux value that is read based on the maximum and minimum values that are set. Then, we can use that scaled lux to calculate the duty cycles that the motors will run at.
